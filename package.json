@@ -1,0 +1,26 @@
+{
+  "name": "sayhello",
+  "version": "1.0.0",
+  "description": "A public discussion thread.",
+  "homepage": "https://github.com/M-A-Seng/SayHello#readme",
+  "bugs": {
+    "url": "https://github.com/M-A-Seng/SayHello/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/M-A-Seng/SayHello.git"
+  },
+  "license": "ISC",
+  "author": "M-A-Seng",
+  "type": "commonjs",
+  "main": "src/server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "mongodb": "^7.3.0"
+  }
+}
